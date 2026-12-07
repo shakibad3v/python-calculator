@@ -46,7 +46,7 @@ The calculator supports the following mathematical operations:
 3. Run the Python script:
 
    ```bash
-   python main.py
+   python calculator.py
    ```
 
 ## Project Purpose
